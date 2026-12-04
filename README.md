@@ -9,7 +9,7 @@ sampai penguat besar, lengkap dengan klasifikasi LEMAH, RENDAH, BAGUS,
 atau TINGGI plus dua LED status.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/NMxFVQe8vdU
 
 ## Komponen
 
